@@ -201,8 +201,9 @@ STORIES = [
     (13, "N AMERICA", "The last title Saturday",
      "Wake Forest edged Miami 34-31 for the ACC crown, Georgia beat "
      "Texas 34-17 in the SEC, Toledo nipped Buffalo 17-16 and Prairie "
-     "View A&M won a 59-57 SWAC shootout. Indiana met UCLA for the "
-     "Big Ten title at night. The Power Four scrap title games from "
+     "View A&M won a 59-57 SWAC shootout. Indiana beat UCLA 31-21 "
+     "to repeat as Big Ten champion and lock a playoff place. The "
+     "Power Four scrap title games from "
      "2027; the playoff bracket lands Sunday.",
      "AP", "football", (-80.8, 35.2)),
     (14, "N AMERICA", "Congress races the shutdown clock",
@@ -781,7 +782,7 @@ SHORT_BODY.update({
     10: "Hegseth urges $1.5tn Pentagon budget for 2027, up from $901bn. (Reuters)",
     11: "Mangione asks 25 years max, apologises: 'not a hero'. (Reuters)",
     12: "Touchdowns at Snyder & Burkburnett 5:03 p.m.; 20m at risk. (Fox/NWS)",
-    13: "Wake 34-31 Miami · Georgia 34-17 Texas · Toledo 17-16 Buffalo. (AP)",
+    13: "Indiana 31-21 UCLA · Wake 34-31 · Georgia 34-17 · Toledo 17-16 (AP)",
     14: "Lawmakers hunt a deal before Friday 11:59 p.m. deadline. (The Hill)",
     15: "Vance speech drags GOP faction fights into the open. (The Hill)",
     16: "Bolsonaro, 71, home under house arrest; 27-year coup sentence. (Reuters)",
