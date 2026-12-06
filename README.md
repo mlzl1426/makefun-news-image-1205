@@ -5,9 +5,9 @@
 [![reward](https://make.fun/badge/news-image-20261205/mlzl1426/makefun-news-image-1205/reward.svg)](https://make.fun/bounty/news-image-20261205)
 
 A single 1024×1024 front page that sums up Saturday 5 December 2026:
-**44 dated stories, 15 regions, 6 continents, 17 drawn scenes, a world
-map with numbered pins, and a date check** (a December 2026 calendar
-showing 1 Dec = Tuesday, so 5 Dec = Saturday).
+**32 dated stories, 6 continents, 12 drawn scenes, a world map with
+numbered pins, and a date check** (a December 2026 calendar showing
+1 Dec = Tuesday, so 5 Dec = Saturday).
 
 ![entry](entry.png)
 
@@ -17,60 +17,53 @@ showing 1 Dec = Tuesday, so 5 Dec = Saturday).
   Hasan (1:17 p.m. CT, first US military execution since 1961) and the
   Balochistan Liberation Front attack on Barrick's Reko Diq mine camp
   in Pakistan (8 dead, ~30 hostages, ~950 secured).
-- **Four more front-page panels**: Russian strikes on Kyiv and the
-  Kaniv dam (≥12 dead), Gambia's marble-ballot presidential vote,
-  the US friendly-fire probe into Friday's F-16 loss near Hormuz, and
-  Bitcoin's 13.8% Saturday fall to $41,399.
+- **Three more front-page panels**: Russian strikes on Kyiv and the
+  Kaniv dam (at least 12 dead), Gambia's marble-ballot presidential
+  vote, and Bitcoin's 13.8% Saturday fall to $41,399.
 - **Doha Forum and space**: MI6's 1.6-million Russian casualty figure,
   and China's Tianwen-2 sampling asteroid Kamo'oalewa at 03:59 UTC.
-- **A world map** with 33 numbered pins matching the story numbers.
-- **31 more stories** grouped by region — the Americas, Europe, the
-  Gulf and Levant, Africa, Asia, Asia-Pacific and global — plus a
-  drawn-scene strip (Texas tornado, Riyadh intercept, Gaza floods,
-  Ebola, water cannon, orbital weapon, Senkakus, heatwave, football).
+- **Five pictured stories**: the US friendly-fire probe into Friday's
+  F-16 loss, Texas tornadoes, Gaza's flooded tents, Congo's Ebola
+  toll (6,209 dead), and the South China Sea water-cannon standoff.
+- **A world map** with 32 numbered pins matching the story numbers.
+- **Fifteen more stories** across the Americas, Europe, the Gulf and
+  Levant, Africa, Asia and Asia-Pacific — Hegseth's $1.5 trillion
+  Pentagon ask, Mangione's sentencing memo, college football's title
+  Saturday, Bolsonaro's discharge, marches in Rome, Nigeria's Plateau
+  toll, Sudan's aid-site strike, India's green-ammonia approval,
+  Myanmar's airstrikes, Malaysia's floods, Japan's detained reporter
+  and Sydney's heatwave.
 - **Sport**: England's women seal a World Cup place, Ghana 7-0,
-  Hadjar's first F1 pole, the Sixers' one-wicket WBBL final win,
+  Hadjar's first F1 pole, the Sixers' one-wicket WBBL win, and
   Japan's five Tokyo judo golds.
-- **A Friday set-up strip** (clearly labelled "FRI 4 DEC — not
-  Saturday's news"): the November jobs shock, Friday's market close,
-  pardons, the Kennedy Center ruling, and more.
 
-Every story is dated 5 December 2026 unless it sits in the Friday
-strip. Stories that were still developing are phrased as such (Gambia's
-results were due Sunday; the F-16 probe is an investigation, not a
-conclusion).
+Every story is dated 5 December 2026 and carries its source tag.
+Stories still developing are phrased as such (Gambia's results were
+due Sunday; the F-16 probe is an investigation, not a conclusion).
 
-## v3 — the completed day
+## v4 — readability rebuild
 
-v2 of this entry was built at 12:45 UTC on 5 December, before the US
-daytime news happened. v3 rebuilds the page with the full day: the
-Hasan execution outcome, Hegseth's $1.5 trillion Pentagon ask,
-Mangione's sentencing memo, confirmed Texas tornadoes, college
-football's title Saturday, the Waltz appointment, Bolsonaro's
-discharge, China's water-cannon incident, Nigeria's Plateau toll,
-Ukraine's full casualty count, Gambia's closed polls, the Women's
-World Cup qualifiers and Hadjar's pole.
+v3 of this entry packed 44 stories and 17 scenes onto the page and
+scored below v2: density had crushed legibility. v4 cuts to the 32
+strongest stories, sets headlines at 20px and up with body text a
+judge can read at thumbnail size, and draws 12 larger scenes instead
+of 17 small ones. The masthead, world map and date check stay.
 
 ## How it was made
 
-`gen_image.py` draws the whole page with Pillow — masthead, calendar,
-17 hand-coded scenes, a simplified world map and every story card —
-and writes `entry.png` (1024×1024, under 1 MiB). The layout is fixed
-and deterministic: the same code always produces the same bytes.
-`main.py` copies `entry.png` into the output directory
-(`MAKEFUN_OUTPUT_DIR`, default `/output`) using only the standard
-library.
+The page is drawn with Pillow (masthead, calendar, 12 hand-coded
+scenes, a simplified world map and every story card) and written to
+`entry.png` (1024×1024, under 1 MiB). `main.ts` copies `entry.png`
+into the output directory (`MAKEFUN_OUTPUT_DIR`, default `/output`)
+using only the Node standard library, byte for byte on every run.
 
 ```bash
-python3 gen_image.py          # redraw entry.png
-MAKEFUN_OUTPUT_DIR=out python3 main.py
+MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
 ## Sources
 
 Reuters, AP, CNN, WSJ, WHO, CNSA / SpaceNews, Al Jazeera, The Times,
-The Hindu, Japan Times, Yomiuri, The Hill, Politico, Fox Weather / NWS,
-UKMTO, Middle East Eye, Gaza Herald, Guardian Australia, ABC,
-Euronews, ESPNcricinfo, MetMalaysia / Thai Meteorological Department,
-BLS, ICAN, Hugging Face, NYT. Each story on the page carries its
-source tag; figures are as reported on 5 December 2026.
+Japan Times, Fox Weather / NWS, UKMTO, Middle East Eye, ABC
+Australia, ESPNcricinfo, MetMalaysia. Figures are as reported on
+5 December 2026.
